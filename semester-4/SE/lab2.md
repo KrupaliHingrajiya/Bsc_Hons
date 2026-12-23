@@ -1,7 +1,6 @@
-# LAB – 02: Hospital Management System
+ LAB – 02: Hospital Management System
 
-
-## 1. User Story Details
+ 1. User Story Details
 
 
 | ID | Epic | User Story | Priority |
@@ -65,7 +64,7 @@
 | US-57 | E6 | As a Nurse, I want to check whether my leave request is pending, approved or rejected so that I know the status of the days I requested off. | Low |
 
 
-## 2. Epic Table
+ 2. Epic Table
 
 | Epic ID | Epic Name | User Story IDs |
 |---|---|---|
