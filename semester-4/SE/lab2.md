@@ -45,7 +45,6 @@
 | US-37 | E8 | As an Accountant, I want to mark payments as paid, unpaid or partially paid so that the website displays the correct payment status for each bill. | High |
 | US-38 | E8 | As an Accountant, I want to view patients' unpaid bills and outstanding amounts so that pending payments can be identified easily. | High |
 | US-39 | E8 | As a Patient, I want to view my hospital bill and pay it using an available online payment method so that I can complete the payment without visiting the billing counter. | High |
-
 | US-40 | E1 | As an Admin, I want to add hospital departments with their names, descriptions and available services so that patients can find the department they need. | Medium |
 | US-41 | E1 | As an Admin, I want to display hospital services such as emergency care, surgery and health checkups so that visitors can easily see what the hospital offers. | Medium |
 | US-42 | E1 | As an Admin, I want to view, edit or remove existing staff account details so that incorrect or outdated account information can be corrected. | Medium |
@@ -62,10 +61,8 @@
 | US-53 | E7 | As a Receptionist, I want to view admission requests with patient details and requested information so that I can check the applications received through the website. | Medium |
 | US-54 | E9 | As an Accountant, I want to generate income and expense reports for selected dates so that the hospital's financial activity can be reviewed. | Medium |
 | US-55 | E9 | As an Accountant, I want to view a patient's insurance policy details and claim records so that the information needed for hospital-related claims is available. | Medium |
-
 | US-56 | E1 | As an Admin, I want to update the hospital address, contact details and facility information so that visitors can always find correct and current information. | Low |
 | US-57 | E6 | As a Nurse, I want to check whether my leave request is pending, approved or rejected so that I know the status of the days I requested off. | Low |
-
 
 
 ## 2. Epic Table
