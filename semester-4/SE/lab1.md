@@ -5,8 +5,8 @@
 
 Krupali Hingrajiya  | 25031701021 |  Batch - 06  | Roll: 395  | 10 December 2026
 |---|---|---|---|---|
-<hr style="border: 2px solid black;">
----
+<hr style="border: 4px solid black;">
+
 
 1.Admin
 
