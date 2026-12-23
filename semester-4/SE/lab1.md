@@ -1,19 +1,10 @@
-****************************************************************
+********************************************************************************
 Hospital Management System
 
 SE Project Document
 
-Krupali Hingrajiya
-
-25031701021
-
-Batch - 06
-
-Roll: 395
-
-10 December 2026
-
-****************************************************************
+Krupali Hingrajiya   25031701021   Batch - 06   Roll: 395   10 December 2026
+********************************************************************************
 
 1.Admin
 
@@ -30,6 +21,8 @@ View Hospital Reports: View reports showing appointments, patients, doctors and 
 Add Hospital Services: Add available services such as emergency care, surgery and health checkups. 
 
 Update Website Information: Edit hospital contact details, address, facilities and other website information.  
+
+
 
 
 2. Doctor
@@ -61,6 +54,8 @@ Update Surgery Details: Add surgery notes, procedure details and post-operative 
 View Appointment List: Access daily and upcoming patient appointments.  
 
 
+
+
 3. Patient
 
 Create Patient Account: Register and create a personal account on the website.
@@ -82,6 +77,8 @@ Request Appointment Cancellation: Submit a request to cancel an existing appoint
 View Surgery Details: Check scheduled surgery dates and related instructions shared by the hospital. 
 
 Receive Notifications: Receive appointment reminders, payment updates and report availability alerts.  
+
+
 
 
 4. Receptionist
@@ -107,6 +104,8 @@ View Bed Availability: Check available hospital rooms and beds before admission.
 Send Appointment Notifications: Send appointment confirmation and reminder messages to patients. 
 
 
+
+
 5. Nurse
 
 View Assigned Patients: Access the list of patients assigned to the nurse.
@@ -128,6 +127,9 @@ View Operation Theatre Details: Check operation theatre assignments and schedule
 Update Vital Signs: Enter patients' blood pressure, temperature, pulse and other recorded readings. 
 
 View Leave Status: Check the approval status of submitted leave applications.
+
+
+
 
 
 6. Accountant
