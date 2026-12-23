@@ -6,7 +6,7 @@
 Krupali Hingrajiya  | 25031701021 |  Batch - 06  | Roll: 395  | 10 December 2026
 |---|---|---|---|---|
 
-
+**---**
 1.Admin
 
 Create User Account: Create accounts for doctors, nurses, receptionists and other hospital staff. 
