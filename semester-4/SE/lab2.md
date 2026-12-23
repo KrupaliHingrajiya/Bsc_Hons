@@ -1,4 +1,5 @@
- LAB – 02: Hospital Management System
+ LAB – 02
+ Hospital Management System
 
  1. User Story Details
 
