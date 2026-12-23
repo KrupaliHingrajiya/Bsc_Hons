@@ -1,23 +1,8 @@
 # LAB – 02: Hospital Management System
 
-## 1. Epic Summary
 
-| Epic ID | Epic Name | User Story IDs |
-|---|---|---|
-| E1 | User, Department & Website Setup | US-01, US-02, US-40, US-41, US-42, US-56 |
-| E2 | Patient Registration & Profiles | US-03, US-04, US-05, US-06, US-07 |
-| E3 | Appointments & Doctor Availability | US-08, US-09, US-10, US-11, US-12, US-13, US-14, US-44, US-45, US-46, US-47 |
-| E4 | Medical Records, Tests & Patient Care | US-15, US-16, US-17, US-18, US-19, US-20, US-21, US-22, US-23, US-24, US-48 |
-| E5 | Surgery & Operation Theatre | US-25, US-26, US-27, US-28, US-29, US-30, US-49, US-50, US-51 |
-| E6 | Staff Shifts & Leave Information | US-31, US-32, US-57 |
-| E7 | Admissions & Bed Availability | US-33, US-52, US-53 |
-| E8 | Hospital Bills & Payments | US-34, US-35, US-36, US-37, US-38, US-39 |
-| E9 | Insurance & Financial Reports | US-54, US-55 |
-| E10 | Hospital Activity Reports | US-43 |
+## 1. User Story Details
 
-## 2. User Story Details
-
-### High Priority
 
 | ID | Epic | User Story | Priority |
 |---|---|---|---|
@@ -61,10 +46,6 @@
 | US-38 | E8 | As an Accountant, I want to view patients' unpaid bills and outstanding amounts so that pending payments can be identified easily. | High |
 | US-39 | E8 | As a Patient, I want to view my hospital bill and pay it using an available online payment method so that I can complete the payment without visiting the billing counter. | High |
 
-### Medium Priority
-
-| ID | Epic | User Story | Priority |
-|---|---|---|---|
 | US-40 | E1 | As an Admin, I want to add hospital departments with their names, descriptions and available services so that patients can find the department they need. | Medium |
 | US-41 | E1 | As an Admin, I want to display hospital services such as emergency care, surgery and health checkups so that visitors can easily see what the hospital offers. | Medium |
 | US-42 | E1 | As an Admin, I want to view, edit or remove existing staff account details so that incorrect or outdated account information can be corrected. | Medium |
@@ -82,9 +63,22 @@
 | US-54 | E9 | As an Accountant, I want to generate income and expense reports for selected dates so that the hospital's financial activity can be reviewed. | Medium |
 | US-55 | E9 | As an Accountant, I want to view a patient's insurance policy details and claim records so that the information needed for hospital-related claims is available. | Medium |
 
-### Low Priority
-
-| ID | Epic | User Story | Priority |
-|---|---|---|---|
 | US-56 | E1 | As an Admin, I want to update the hospital address, contact details and facility information so that visitors can always find correct and current information. | Low |
 | US-57 | E6 | As a Nurse, I want to check whether my leave request is pending, approved or rejected so that I know the status of the days I requested off. | Low |
+
+
+
+## 2. Epic Table
+
+| Epic ID | Epic Name | User Story IDs |
+|---|---|---|
+| E1 | User, Department & Website Setup | US-01, US-02, US-40, US-41, US-42, US-56 |
+| E2 | Patient Registration & Profiles | US-03, US-04, US-05, US-06, US-07 |
+| E3 | Appointments & Doctor Availability | US-08, US-09, US-10, US-11, US-12, US-13, US-14, US-44, US-45, US-46, US-47 |
+| E4 | Medical Records, Tests & Patient Care | US-15, US-16, US-17, US-18, US-19, US-20, US-21, US-22, US-23, US-24, US-48 |
+| E5 | Surgery & Operation Theatre | US-25, US-26, US-27, US-28, US-29, US-30, US-49, US-50, US-51 |
+| E6 | Staff Shifts & Leave Information | US-31, US-32, US-57 |
+| E7 | Admissions & Bed Availability | US-33, US-52, US-53 |
+| E8 | Hospital Bills & Payments | US-34, US-35, US-36, US-37, US-38, US-39 |
+| E9 | Insurance & Financial Reports | US-54, US-55 |
+| E10 | Hospital Activity Reports | US-43 |
