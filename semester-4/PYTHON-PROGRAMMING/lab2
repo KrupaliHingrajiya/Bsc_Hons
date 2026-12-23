@@ -1,1 +1,149 @@
+<a href='https://www.darshan.ac.in/'> <img src='https://www.darshan.ac.in/Content/media/DU_Logo.svg' width="150" height="200"/></a>
+<pre>
+<center><b><h2> Python Programming - 2501CS403 </b></center>
+<center><b><h2>Lab - 2</b></center>    
+<left><b><h3>Roll No. : </b></left>  
+<left><b><h3>Name : </b></left>   
+<pre>  
+### 01) WAP to accept your name and display a welcome message.
+Name=input("Enter your Name: ")
+print("Welcome,",Name)
+### 02) WAP to get day, month and year from the user and print the date in the given format: 14-12-2026.
+Day=int(input("Enter a Day: "))
+Month=int(input("Enter a Month: "))
+Year=int(input("Enter a Year: "))
+print(Day , "-" , Month , "-" , Year)
+### 03) WAP to accept basic salary from the user. Calculate HRA (20% of basic), DA (15% of basic), and PF deduction (12% of basic). Print the gross and net salary.
+Salary=int(input("Enter your Salary: "))
+HRA=0.20 * Salary
+DA=0.15 * Salary
+PF=0.12 * Salary
+print("Gross = ", (HRA+DA+PF)) 
+print("Net Salary = ", ((HRA+DA+PF)-PF)) 
+### 04) WAP to accept total seconds as an integer input and convert it into hours, minutes, and remaining seconds using floor division (//) and modulus (%) operators.
+total_seconds = int(input("Enter total seconds: "))
 
+hours = total_seconds // 3600
+remaining_after_hours = total_seconds % 3600
+minutes = remaining_after_hours // 60
+seconds = remaining_after_hours % 60
+
+print(f"{hours} hour(s), {minutes} minute(s), and {seconds} second(s)")
+### 05) WAP to accept units consumed and calculate the total bill based on slab rates:
+- First 100 units: ₹5/unit
+- Next 100 units (101–200): ₹7/unit
+- Above 200 units: ₹10/unit
+- Add a fixed meter charge of ₹50.
+units = int(input("enter units:"))
+Total_bill=0
+if units<=100:
+    Total_bill=units*5
+elif units<=200:
+    Total_bill=(100*5)+(units*7)
+else:
+    Total_bill=(100*5)+(100*7)+(units*10)
+print("Total bill:",Total_bill+50)
+### 06) WAP using match-case statement to accept an integer between 1 and 7 from the user and display the corresponding day of the week (Monday through Sunday). If the user enters any number outside this range, display an appropriate error message using the default wildcard case (_).
+day_number = int(input("Enter a number between 1 and 7: "))
+
+match day_number:
+  case 1:
+    print("Monday")
+  case 2:
+    print("Tuesday")
+  case 3:
+    print("Wednesday")
+  case 4:
+    print("Thursday")
+  case 5:
+    print("Friday")
+  case 6:
+    print("Saturday")
+  case 7:
+    print("Sunday")
+  case _:
+    print("Invalid input! Please enter a number between 1 and 7.")
+### 07) WAP using the ternary (conditional) operator to accept an integer from the user and determine whether the number is even or odd.
+Number = int(input("Enter a Number: "))
+print("Number is even." if Number%2==0 else "Number is odd.")
+### 08) WAP to accept an integer N and print its multiplication table up to 10. Also compute the sum of all even and odd numbers separately from 1 to N.
+n = int(input("Enter an integer N: "))
+
+print(f"\nMultiplication table of {n}:")
+for i in range(1, 11):
+  print(f"{n} x {i} = {n * i}")
+
+even_sum = 0
+odd_sum = 0
+
+for num in range(1, n + 1):
+  if num % 2 == 0:
+    even_sum += num
+  else:
+    odd_sum += num
+
+print(f"\nSum of even numbers from 1 to {n}: {even_sum}")
+print(f"Sum of odd numbers from 1 to {n}: {odd_sum}")
+
+### 09) WAP to read an integer and reverse its digits using a while loop (without converting it to a string). Check whether the original number is a palindrome.
+num = int(input("Enter an integer: "))
+original = num
+reversed_num = 0
+
+if num < 0:
+  print(f"Reversed number: -{int(str(abs(num)))}" if False else "Negative numbers are not palindromes.")
+  temp = abs(num)
+  while temp > 0:
+    digit = temp % 10
+    reversed_num = reversed_num * 10 + digit
+    temp //= 10
+  reversed_num = -reversed_num
+  print(f"Reversed number: {reversed_num}")
+else:
+  temp = num
+  while temp > 0:
+    digit = temp % 10
+    reversed_num = reversed_num * 10 + digit
+    temp //= 10
+  print(f"Reversed number: {reversed_num}")
+  if original == reversed_num:
+    print(f"{original} is a palindrome.")
+  else:
+    print(f"{original} is not a palindrome.")
+### 10) WAP to print a right-angled triangle of * for N row.
+n = int(input("Enter number of rows (N): "))
+
+for i in range(1, n + 1):
+  print("*" * i)
+### 11) WAP to print Prime numbers from 1 to given N.
+n = int(input("Enter a Number: "))
+for i in range(1,n):
+        count=0
+        for j in range(1,i+1):
+            if(i%j==0):
+                count+=1
+
+        if(count==2):
+            print(i)
+### 12) WAP to display a restaurant menu in a well-formatted manner using f-strings in the print() function.
+menu = [
+    ("Starters", "Paneer Tikka", 220.0),
+    ("Starters", "Hara Bhara Kabab", 180.0),
+    ("Main Course", "Butter Paneer Masala", 260.0),
+    ("Main Course", "Dal Tadka", 170.0),
+    ("Breads", "Garlic Naan", 60.0),
+    ("Beverages", "Masala Chaas", 40.0),
+]
+
+width = 48
+print("=" * width)
+print(f"{'SPICE GARDEN RESTAURANT':^{width}}")
+print(f"{'MENU':^{width}}")
+print("=" * width)
+print(f"{'Category':<14} {'Item':<22} {'Price':>10}")
+print("-" * width)
+
+for category, item, price in menu:
+  print(f"{category:<14} {item:<22} Rs.{price:>7.2f}")
+
+print("=" * width)
