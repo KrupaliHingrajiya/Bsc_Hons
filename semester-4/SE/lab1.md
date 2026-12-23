@@ -146,3 +146,4 @@ View Employee Shift Details: Check the assigned shifts and working schedules of 
 
 View Leave Records: Access previous and current employee leave records.
 
+---
