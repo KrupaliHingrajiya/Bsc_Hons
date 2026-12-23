@@ -1,6 +1,6 @@
  LAB – 02
  Hospital Management System
-
+---
 
 1. User Story Details
 
@@ -65,9 +65,9 @@
 | US-55 | E9 | As an Accountant, I want to view a patient's insurance policy details and claim records so that the information needed for hospital-related claims is available. | Medium |
 
 
+---
 
-
- 1. User Story Details (Product Backlog)
+ 2. User Story Details (Product Backlog)
 
 
 | ID | Epic | User Story | Priority |
@@ -130,8 +130,8 @@
 | US-56 | E1 | As an Admin, I want to update the hospital address, contact details and facility information so that visitors can always find correct and current information. | Low |
 | US-57 | E6 | As a Nurse, I want to check whether my leave request is pending, approved or rejected so that I know the status of the days I requested off. | Low |
 
-
- 2. Epic Table
+---
+ 3. Epic Table
 
 | Epic ID | Epic Name | User Story IDs |
 |---|---|---|
